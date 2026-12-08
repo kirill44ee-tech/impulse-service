@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Импульс Сервис | Ремонт бытовой техники</title>
+    <title>Импульс Сервис | Ремонт и продажа бытовой техники</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -16,8 +16,9 @@
         <div class="container nav-container">
             <div class="logo"><i class="fa-solid fa-bolt"></i> Импульс Сервис</div>
             <nav class="nav-links" id="nav-links">
-                <a href="#services">Услуги</a>
-                <a href="#gallery">Работы</a>
+                <a href="#services">Ремонт</a>
+                <a href="#sales">Б/У Техника</a>
+                <a href="#features">Особенности</a>
                 <a href="#reviews">Отзывы</a>
                 <a href="#contacts">Контакты</a>
             </nav>
@@ -33,6 +34,9 @@
         <div class="hero-overlay"></div>
         <div class="blob blob-1 parallax" data-speed="2"></div>
         <div class="blob blob-2 parallax" data-speed="-2"></div>
+        
+        <img src="assets/images/master.jpg" alt="Мастер по ремонту" class="hero-master-img">
+
         <div class="container hero-content">
             <div class="rating-badge reveal"><span>4.9</span> 18 отзывов на Яндекс Картах</div>
             <h1 class="reveal">Мы предлагаем <br><span class="typing-text" id="typing-text"></span></h1>
@@ -58,55 +62,96 @@
         </div>
     </section>
 
+    <!-- РЕМОНТ ТЕХНИКИ -->
     <section id="services" class="section">
         <div class="container">
-            <h2 class="section-title reveal">Популярные услуги</h2>
+            <h2 class="section-title reveal">Ремонт бытовой техники</h2>
             <div class="services-grid">
                 <div class="service-card reveal tilt-card">
-                    <div class="service-icon"><i class="fa-solid fa-microchip"></i></div>
-                    <h3>Диагностика модулей</h3>
-                    <p>Выявление неисправностей плат управления стиральных машин, холодильников и другой техники.</p>
-                    <div class="price">от 700 ₽</div>
+                    <div class="service-icon"><i class="fa-solid fa-jug-detergent"></i></div>
+                    <h3>Ремонт стиральных машин</h3>
+                    <p>Ремонт стиральных и сушильных машин. Возможен выезд мастера на дом.</p>
+                    <div class="price">от 1000 ₽</div>
+                </div>
+                <div class="service-card reveal tilt-card" style="transition-delay: 0.1s;">
+                    <div class="service-icon"><i class="fa-solid fa-sink"></i></div>
+                    <h3>Ремонт посудомоечных машин</h3>
+                    <p>Ремонт посудомоечных машин на дому или в сервисном центре.</p>
+                    <div class="price">от 1000 ₽</div>
+                </div>
+                <div class="service-card reveal tilt-card" style="transition-delay: 0.2s;">
+                    <div class="service-icon"><i class="fa-solid fa-box"></i></div>
+                    <h3>Ремонт микроволновых печей</h3>
+                    <p>Ремонт СВЧ-печей любой сложности. Замена магнетронов и плат.</p>
+                    <div class="price">от 500 ₽</div>
                 </div>
                 <div class="service-card reveal tilt-card" style="transition-delay: 0.1s;">
                     <div class="service-icon"><i class="fa-solid fa-fire-burner"></i></div>
                     <h3>Ремонт варочных панелей</h3>
-                    <p>Замена нагревательных элементов и восстановление сенсорного управления.</p>
+                    <p>Ремонт варочных панелей. Электрические и индукционные поверхности.</p>
                     <div class="price">от 1000 ₽</div>
                 </div>
                 <div class="service-card reveal tilt-card" style="transition-delay: 0.2s;">
-                    <div class="service-icon"><i class="fa-solid fa-jug-detergent"></i></div>
-                    <h3>Ремонт стиральных машин</h3>
-                    <p>Устранение протечек, замена подшипников, насосов и других изнашиваемых деталей.</p>
-                    <div class="price">от 800 ₽</div>
+                    <div class="service-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Ремонт модулей и плат</h3>
+                    <p>Ремонт любой сложности. Пайка и замена деталей плат управления.</p>
+                    <div class="price">от 2500 ₽</div>
                 </div>
-            </div>
-
-            <div class="extended-services reveal">
-                <h3>Мы также ремонтируем:</h3>
-                <ul class="extended-list">
-                    <li><i class="fa-solid fa-snowflake"></i> Холодильники</li>
-                    <li><i class="fa-solid fa-box"></i> Микроволновые печи</li>
-                    <li><i class="fa-solid fa-fire"></i> Духовые шкафы</li>
-                    <li><i class="fa-solid fa-sink"></i> Посудомоечные машины</li>
-                    <li><i class="fa-solid fa-mug-hot"></i> Кофемашины</li>
-                    <li><i class="fa-solid fa-wind"></i> Пылесосы</li>
-                    <li><i class="fa-solid fa-temperature-arrow-down"></i> Морозильные камеры</li>
-                    <li><i class="fa-solid fa-plug"></i> Мелкая бытовая техника</li>
-                </ul>
+                <div class="service-card reveal tilt-card" style="transition-delay: 0.3s;">
+                    <div class="service-icon"><i class="fa-solid fa-stethoscope"></i></div>
+                    <h3>Диагностика электронных модулей</h3>
+                    <p>Выявление неисправностей плат управления стиральных машин и холодильников.</p>
+                    <div class="price">от 700 ₽</div>
+                </div>
             </div>
         </div>
     </section>
 
+    <!-- ПРОДАЖА Б/У ТЕХНИКИ -->
+    <section id="sales" class="section gallery-bg">
+        <div class="container">
+            <h2 class="section-title reveal">Продажа б/у техники с гарантией</h2>
+            <div class="services-grid">
+                <div class="service-card reveal tilt-card" style="border-top-color: #22c55e;">
+                    <div class="service-icon"><i class="fa-solid fa-jug-detergent" style="color: #22c55e;"></i></div>
+                    <h3>Стиральные машины б/у</h3>
+                    <p>Полностью проверенные стиральные машины с гарантией. Возможна доставка и установка.</p>
+                    <div class="price">от 7000 ₽</div>
+                </div>
+                <div class="service-card reveal tilt-card" style="border-top-color: #22c55e; transition-delay: 0.1s;">
+                    <div class="service-icon"><i class="fa-solid fa-box" style="color: #22c55e;"></i></div>
+                    <h3>Микроволновые печи б/у</h3>
+                    <p>Микроволновые печи (СВЧ) в отличном состоянии с проверкой и гарантией.</p>
+                    <div class="price">от 3000 ₽</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ОСОБЕННОСТИ -->
+    <section id="features" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Наши особенности</h2>
+            <div class="features-grid reveal">
+                <div class="feature-item"><i class="fa-solid fa-shield-halved"></i> Гарантия на все работы</div>
+                <div class="feature-item"><i class="fa-solid fa-truck-fast"></i> Выезд на дом и доставка</div>
+                <div class="feature-item"><i class="fa-solid fa-screwdriver-wrench"></i> Установка и настройка</div>
+                <div class="feature-item"><i class="fa-solid fa-credit-card"></i> Оплата картой и СБП</div>
+                <div class="feature-item"><i class="fa-solid fa-wifi"></i> Wi-Fi в сервисе</div>
+                <div class="feature-item"><i class="fa-solid fa-dog"></i> Можно с собакой</div>
+                <div class="feature-item"><i class="fa-solid fa-gears"></i> Сервисное обслуживание</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ -->
     <section id="gallery" class="section gallery-bg">
         <div class="container">
-            <h2 class="section-title reveal">Наши работы</h2>
+            <h2 class="section-title reveal">Примеры наших работ</h2>
             <div class="carousel-wrapper reveal">
                 <button class="carousel-btn prev" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
-                
                 <div class="carousel-container">
                     <div class="carousel-track" id="carouselTrack">
-                        <!-- ОСТАВЛЕНЫ ТОЛЬКО 3 ОРИГИНАЛЬНЫЕ КАРТОЧКИ -->
                         <div class="gallery-item">
                             <img src="assets/images/1.webp" alt="Ремонт духового шкафа">
                             <div class="gallery-overlay"><span>Ремонт духового шкафа</span></div>
@@ -121,8 +166,31 @@
                         </div>
                     </div>
                 </div>
-
                 <button class="carousel-btn next" id="nextBtn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ДОПОЛНИТЕЛЬНАЯ ИНФОРМАЦИЯ -->
+    <section class="section" style="padding-top: 20px;">
+        <div class="container">
+            <div class="info-grid reveal">
+                <div class="info-block">
+                    <h3><i class="fa-solid fa-list-check" style="color: var(--accent);"></i> Ремонтируем всё:</h3>
+                    <p>Гладильные системы, крупная бытовая техника, микроволновые печи, кофемашины, парогенераторы, стиральные машины, посудомоечные машины, холодильники, телевизоры, духовки, электроплиты, пылесосы, сушильные машины.</p>
+                </div>
+                <div class="info-block">
+                    <h3><i class="fa-solid fa-money-bill-wave" style="color: var(--accent);"></i> Способы оплаты:</h3>
+                    <p>QR-код, наличные, банковский перевод, оплата картой, СБП.</p>
+                    <h3 style="margin-top: 20px;"><i class="fa-solid fa-tags" style="color: var(--accent);"></i> Акции:</h3>
+                    <p>Скидки на ремонт и покупку техники.</p>
+                </div>
+                <div class="info-block">
+                    <h3><i class="fa-solid fa-clock" style="color: var(--accent);"></i> Время доставки:</h3>
+                    <p>В течение дня.</p>
+                    <h3 style="margin-top: 20px;"><i class="fa-solid fa-paw" style="color: var(--accent);"></i> Посещение с животными:</h3>
+                    <p>Разрешено со всеми животными.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -172,7 +240,7 @@
                     <iframe src="https://yandex.ru/map-widget/v1/?ll=53.218368%2C56.834506&z=16&pt=53.218368,56.834506,pm2rdm" allowfullscreen="true"></iframe>
                 </div>
             </div>
-            <div class="footer-bottom">&copy; 2024 Импульс Сервис. Ремонт бытовой техники.</div>
+            <div class="footer-bottom">&copy; 2024 Импульс Сервис. Ремонт и продажа бытовой техники.</div>
         </div>
     </section>
     <script src="js/main.js"></script>
